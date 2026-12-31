@@ -8,7 +8,7 @@ SURE = 0.3
 PERSON = 0
 
 # the couch because my leopard blanket defeated the model, rawr :3
-COUCH = (0.30, 0.55, 0.80, 1.00) # left, top, right, bottom (0 to 1)
+COUCH = (0, 0, 1, 1) # left, top, right, bottom (0 to 1)
 
 model = ort.InferenceSession(str(HERE / "yolo26n.onnx"))
 
