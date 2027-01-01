@@ -23,6 +23,10 @@ print("Judas has awoken")
 
 while True:
     take_photo()
+    if PHOTO.stat().st_size == 0: # apparenly my locked phone cant take photos
+        print("I have been blinded")
+        time.sleep(LOOK_EVERY)
+        continue
     now = time.monotonic()
     seen = person_here(PHOTO)
     PHOTO.unlink() # he looks, he doesnt keep
